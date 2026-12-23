@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Mvc;
 using webapi.Models;
 using Microsoft.Data.SqlClient;
 
-
 namespace WebAPI.Controllers {
     [Route("api/[controller]")]
     [ApiController]
